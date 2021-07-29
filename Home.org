@@ -1,1 +1,15 @@
-Welcome to the StarVim wiki!
+* Welcome to the StarVim wiki!
+
+** Get Started
+
+  This is preconfigured neovim setup configured using lua.
+
+** Why Lua ?
+
+ [[check here for the reasons to use lua][https://github.com/tjdevries/config_manager/blob/master/presentations/lua_design_principles/presentation.md]]
+
+** Should I move from Vim script
+   If you are comfortable in vim script then you may like to stay where you are comfortable. If you like a challenge, then I suggest you to try out StarVim 
+
+** End of home
+   Thank you guys for checking out StarVim. If you liked it please remember to give a Star. If you could suggest some new features be sure to put a PR or Suggest it in the Feature template of Issues.
